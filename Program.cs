@@ -36,7 +36,7 @@ namespace AssignmentS4
         {
             Console.WriteLine("Welcome to the Library!");
         }
-        static void main()
+        static void Main()
         {
             //Q1
             double[] prices = { 25.5, 40.0, 33.75 };
